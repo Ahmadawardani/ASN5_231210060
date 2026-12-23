@@ -1,0 +1,18 @@
+[DOKUMEN REFERENSI INTERNAL: SOP LIMIT TRANSFER HARIAN NASABAH]
+Kode Dokumen: SOP-OPS-TRF-2026-01
+Berlaku Untuk: Layanan Teller Cabang, ATM, dan Mobile Banking
+
+1. Nasabah Tabungan Reguler (Silver):
+   - Limit transfer harian antar rekening bank yang sama: maksimal Rp 25.000.000 per hari (Mobile Banking/ATM) atau Rp 100.000.000 per hari melalui Teller Cabang.
+   - Limit transfer harian antar bank (BI-FAST / Online): maksimal Rp 15.000.000 per hari melalui Mobile Banking/ATM.
+
+2. Nasabah Tabungan Gold:
+   - Limit transfer harian antar rekening bank yang sama: maksimal Rp 100.000.000 per hari (Mobile Banking/ATM) atau Rp 250.000.000 per hari melalui Teller Cabang.
+   - Limit transfer harian antar bank (BI-FAST / Online): maksimal Rp 50.000.000 per hari.
+
+3. Nasabah Tabungan Platinum / Prioritas:
+   - Limit transfer harian antar rekening bank yang sama: maksimal Rp 500.000.000 per hari (Mobile Banking) atau tanpa batas nominal harian khusus melalui Teller Cabang sesuai verifikasi saldo.
+   - Limit transfer harian antar bank: maksimal Rp 250.000.000 per hari melalui Mobile Banking, dan maksimal Rp 1.000.000.000 per hari melalui layanan RTGS/SKN di Teller Cabang.
+
+4. Prosedur Verifikasi Teller:
+   - Setiap transaksi transfer melalui loket teller di atas Rp 100.000.000 wajib disertai verifikasi KTP asli nasabah, buku tabungan/kartu debit, serta otorisasi Supervisor Teller.
